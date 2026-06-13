@@ -1,0 +1,45 @@
+.stripe-integration-subcription-section {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+.stripe-integration-subcription-section .no-stripe-id-msg,
+.stripe-integration-subcription-section .not-login-msg,
+.stripe-integration-subcription-section .stripe-error-msg {
+    color: rgb(255, 0, 0);
+    font-weight: 700;
+}
+
+.stripe-integration-subcription-section .no-stripe-id-msg {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.stripe-integration-subcription-section .no-stripe-id-msg a {
+    text-decoration: underline;
+}
+
+.stripe-integration-subcription-section .loading-msg {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.stripe-integration-subcription-section .loading-msg .loading-spinner {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.stripe-integration-subcription-section .loading-msg .waiting-msg {
+    color: rgb(0, 128, 0);
+    font-weight: 700;
+}
+
+.user-switched .sub-menu .billing-menu-item {
+    display: none !important;
+}
+
+.user-switched .bb-profile-grid #manage-subscription-personal-li {
+    display: none;
+}
